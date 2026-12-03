@@ -1,0 +1,18 @@
+{
+  "name": "ecoroute-playwright",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Playwright E2E tests for EcoRoute AI: Account Security and Password Recovery",
+  "engines": {
+    "node": ">=20.12"
+  },
+  "scripts": {
+    "test": "playwright test",
+    "test:account": "playwright test --project=chromium-account-security",
+    "test:recovery": "playwright test --project=chromium-password-recovery",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.65.2"
+  }
+}

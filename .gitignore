@@ -1,0 +1,11 @@
+node_modules/
+test-results/
+playwright/.auth/
+.env
+.env.*
+!.env.example
+# Reports from authenticated runs record typed passwords and reset links. Share only after review.
+playwright-report/
+blob-report/
+.playwright-mcp/
+*.log
